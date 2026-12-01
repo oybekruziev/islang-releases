@@ -38,13 +38,19 @@
   <div class="wrap">
     <a class="brand" href="/"><img src="/icon.png" alt="" width="28" height="28">Islang</a>
     <nav class="links" aria-label="Main">
-      <a href="#features">Features</a>
-      <a href="#pets">Pets</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#new" data-i18n="nav.new">New</a>
+      <a href="#pets" data-i18n="nav.pets">Pets</a>
       <a href="/changelog/">Changelog</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
     </nav>
-    <a class="btn primary sm" href="https://buy.polar.sh/polar_cl_jzejOnnoJKnUOzVvu8drq5IjTSCk9HWBKVAUm0XifPE">Buy for $4.99</a>
+    <div class="nav-r">
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="en" aria-pressed="true">EN</button><button data-lang="ru" aria-pressed="false">RU</button><button data-lang="uz" aria-pressed="false">UZ</button>
+      </div>
+      <a class="btn primary sm" href="https://buy.polar.sh/polar_cl_jzejOnnoJKnUOzVvu8drq5IjTSCk9HWBKVAUm0XifPE">Buy for $4.99</a>
+    </div>
   </div>
 </header>
 
@@ -52,14 +58,20 @@
 <section class="hero">
   <div class="wrap">
     <a class="news" href="/changelog/#v0.30"><span>New</span>Islang 0.30: swipe between pages, share Islang</a>
-    <h1>Your notch,<br><em>finally alive.</em></h1>
-    <p class="lead">Islang turns the black strip at the top of your Mac into a live island. Music, meetings, focus and AirPods show up right where your eyes already are.</p>
+    <h1 data-i18n-html="hero.h1">Your notch,<br><em>finally alive.</em></h1>
+    <p class="lead" data-i18n="hero.lead">Islang turns the black strip at the top of your Mac into a live island. Music, meetings, focus and AirPods show up right where your eyes already are.</p>
     <div class="row">
       <a class="btn primary" href="https://buy.polar.sh/polar_cl_jzejOnnoJKnUOzVvu8drq5IjTSCk9HWBKVAUm0XifPE"><svg class="apl" viewBox="0 0 17 20" fill="currentColor" aria-hidden="true"><path d="M14 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.5 4.8 1.8 5.8.9 7.4c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 1.9 2.7 3.3 2.7 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-2.9-4.6zM11.4 2.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>Buy for $4.99</a>
       <a class="btn ghost" data-dl href="https://github.com/oybekruziev/islang-releases/releases/download/v0.30/Islang-0.30.dmg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Download for Mac</a>
     </div>
-    <p class="fine">One-time $4.99. Apple silicon and Intel. macOS 14 or later, with or without a notch.</p>
+    <ul class="facts" aria-label="Islang in numbers">
+      <li><b>$4.99</b><span data-i18n="fact.price">once, no subscription</span></li>
+      <li><b>&lt;4&nbsp;MB</b><span data-i18n="fact.size">download</span></li>
+      <li><b>0</b><span data-i18n="fact.track">trackers or ads</span></li>
+      <li><b>6</b><span data-i18n="fact.langs">languages</span></li>
+    </ul>
+    <p class="fine" data-i18n="hero.fine">One-time $4.99. Apple silicon and Intel. macOS 14 or later, with or without a notch.</p>
     <p class="promise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Runs on your Mac. We don't collect your data.</p>
 
     <div class="mac">
@@ -121,7 +133,7 @@
 <section id="features">
   <div class="wrap">
     <div class="head">
-      <h2>What lives in the notch</h2>
+      <h2 data-i18n="feat.h">What lives in the notch</h2>
       <p>Hover for a peek, click for the whole island. It works with Spotify, Apple Music, Calendar, Zoom, Meet, AirPods, your browser, and messages from Telegram, WhatsApp, Discord and Slack.</p>
     </div>
     <div class="grid3">
@@ -141,7 +153,7 @@
         </div></div>
       </article>
       <article class="card">
-        <h3>Calendar</h3>
+        <h3>Calendar <span class="tag new" data-i18n="tag.updated">Updated</span></h3>
         <p>Today's meetings in the notch, with a Join button when a call is about to start.</p>
         <div class="viz"><div class="mini col fx-cal" data-fx="cal" role="img" aria-label="This week's calendar with a meeting about to start">
           <div class="cal" data-week><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><b>24</b><b>25</b><b class="today">26</b><b>27</b><b>28</b><b>29</b><b>30</b></div>
@@ -150,7 +162,7 @@
         </div></div>
       </article>
       <article class="card">
-        <h3>Focus</h3>
+        <h3>Focus <span class="tag new" data-i18n="tag.updated">Updated</span></h3>
         <p>A Pomodoro timer that lives in the notch and keeps your Mac awake while you work.</p>
         <div class="viz"><div class="mini fx-focus" data-fx="focus" role="img" aria-label="Focus timer counting down">
           <div class="ff-ring" style="--p:.03"><svg viewBox="0 0 24 24" fill="none" stroke="#ff9f0a" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="7"/><path d="M12 9.5V13l2 1.6M9.5 3h5"/></svg></div>
@@ -159,7 +171,7 @@
         </div></div>
       </article>
       <article class="card">
-        <h3>Clipboard and friends</h3>
+        <h3>Clipboard and friends <span class="tag new" data-i18n="tag.updated">Updated</span></h3>
         <p>Your last copies, one click away. Send text or a file to a friend's notch by email.</p>
         <div class="viz"><div class="mini col fx-clip" data-fx="clip" role="img" aria-label="Clipboard history with new copies arriving">
           <div class="clip"><span class="ic">S</span><span class="ct">Sardor sent brief.pdf</span><span class="open">Open</span></div>
@@ -193,6 +205,51 @@
           <div class="hud"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><div class="lvl"><b data-bri style="width:80%;background:#ffd166"></b></div><span class="num" data-brin>80</span></div>
         </div></div>
       </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="new">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="new.h">New in 0.31</h2>
+      <p data-i18n="new.p">The biggest update so far. Every picture below is a real screenshot of the app.</p>
+    </div>
+    <div class="shots">
+      <figure class="shot"><div class="media"><img src="/img/new/f-world.webp" alt="World clock: four cities with work hours on a 24-hour strip" loading="lazy" width="900" height="363"></div>
+        <figcaption><b data-i18n="new.world">World clock</b><span data-i18n="new.world.s">Up to eight cities. Point at the strip to see every city at that hour.</span><em class="tag new">New</em></figcaption></figure>
+      <figure class="shot"><div class="media contain"><img src="/img/new/f-alarm.webp" alt="A desk clock rings under the notch when the timer ends" loading="lazy" width="380" height="440"></div>
+        <figcaption><b data-i18n="new.timer">Timer that rings</b><span data-i18n="new.timer.s">5 to 60 minutes. When it ends, a little desk clock rings under the notch.</span><em class="tag new">New</em></figcaption></figure>
+      <figure class="shot"><div class="media left"><img src="/img/new/f-annotate.webp" alt="Screenshot editor with an arrow, a box, text and a hidden area" loading="lazy" width="810" height="327"></div>
+        <figcaption><b data-i18n="new.mark">Mark up screenshots</b><span data-i18n="new.mark.s">Arrows, boxes, text, crop, and solid black to hide what others should not see.</span><em class="tag new">New</em></figcaption></figure>
+      <figure class="shot"><div class="media left"><img src="/img/new/f-calendar.webp" alt="Type or say a new event, and share your free time" loading="lazy" width="900" height="337"></div>
+        <figcaption><b data-i18n="new.cal">Events in plain words</b><span data-i18n="new.cal.s">Type or say “tomorrow at 15:00 call with Anna”. Share your free time as text or a picture.</span><em class="tag new">New</em></figcaption></figure>
+      <figure class="shot full"><div class="media left"><img src="/img/new/f-shortcuts.webp" alt="Settings with a shortcut for every tool" loading="lazy" width="900" height="450"></div>
+        <figcaption><b data-i18n="new.keys">Your own shortcuts</b><span data-i18n="new.keys.s">Record keys for every tool: copy text from the screen, timer, notes, colour picker and more.</span><em class="tag new">New</em></figcaption></figure>
+    </div>
+    <ul class="also">
+      <li data-i18n="also.1">Copy text from any part of the screen</li>
+      <li data-i18n="also.2">Teleprompter under the camera, hidden from screen sharing</li>
+      <li data-i18n="also.3">Plan the morning, wrap up the evening</li>
+      <li data-i18n="also.4">Rain alerts and °C/°F</li>
+      <li data-i18n="also.5">Two-way sync with Apple Reminders</li>
+      <li data-i18n="also.6">Codex and Claude plan limits</li>
+      <li data-i18n="also.7">Unread counts from your Dock</li>
+      <li data-i18n="new.sys.s">Every CPU core, memory pressure and network speed.</li>
+      <li data-i18n="also.8">Uzbek, German, Spanish and Japanese</li>
+    </ul>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="who.h">Made for how you work</h2></div>
+    <div class="who">
+      <article><h3 data-i18n="who.dev">Developers</h3><p data-i18n="who.dev.s">See when Claude Code or Codex waits for you, answer from the notch, and watch your plan limits.</p></article>
+      <article><h3 data-i18n="who.des">Designers</h3><p data-i18n="who.des.s">Pick colours, keep hex swatches, mark up screenshots and copy text out of any picture.</p></article>
+      <article><h3 data-i18n="who.stu">Students</h3><p data-i18n="who.stu.s">Pomodoro rounds, a timer that rings, focus sounds and a gentle nudge when a chat pulls you away.</p></article>
+      <article><h3 data-i18n="who.rem">Remote teams</h3><p data-i18n="who.rem.s">Join calls on time, check your camera first, and see every teammate’s working hours.</p></article>
     </div>
   </div>
 </section>
@@ -350,6 +407,37 @@
   </div>
 </section>
 
+
+<section id="how-to-buy">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="buy.h">Three steps, about a minute</h2></div>
+    <ol class="steps">
+      <li><b data-i18n="buy.1">Buy</b><span data-i18n="buy.1s">Pay $4.99 once with a card or Apple Pay on Polar.</span></li>
+      <li><b data-i18n="buy.2">Get your key</b><span data-i18n="buy.2s">It arrives by email in a minute. You can also find it in your Polar portal.</span></li>
+      <li><b data-i18n="buy.3">Paste it in Islang</b><span data-i18n="buy.3s">Open Settings, Account, enter your email and the key. Done.</span></li>
+    </ol>
+    <div class="seen"><span data-i18n="seen">As seen on</span>
+      <a href="https://macbase.app/apps/islang?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Islang is featured on MacBase" height="44" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section id="permissions">
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="perm.h">What Islang asks for, and why</h2><p data-i18n="perm.p">Every permission is optional. Turn on only what you use; everything stays on your Mac.</p></div>
+    <div class="perms">
+      <div><b data-i18n="perm.cal">Calendars and Reminders</b><span data-i18n="perm.cal.s">To show your next events, add the ones you type, and sync reminders if you turn it on.</span></div>
+      <div><b data-i18n="perm.ax">Accessibility</b><span data-i18n="perm.ax.s">To paste a copy back into the app you were in, and read unread badges from the Dock.</span></div>
+      <div><b data-i18n="perm.scr">Screen Recording</b><span data-i18n="perm.scr.s">For screenshots and copying text from the screen. Text is read on your Mac.</span></div>
+      <div><b data-i18n="perm.mic">Microphone and Speech</b><span data-i18n="perm.mic.s">Only while you dictate a new event. Nothing is recorded.</span></div>
+      <div><b data-i18n="perm.cam">Camera</b><span data-i18n="perm.cam.s">For the mirror before a call. It runs only while you look at it.</span></div>
+      <div><b data-i18n="perm.loc">Location</b><span data-i18n="perm.loc.s">Rough location for weather, rain alerts and travel time to a meeting.</span></div>
+      <div><b data-i18n="perm.not">Notifications</b><span data-i18n="perm.not.s">So reminders, the timer and focus rounds can reach you when the island is closed.</span></div>
+      <div><b data-i18n="perm.ae">Automation</b><span data-i18n="perm.ae.s">To control Music or Spotify, read Mail, and type your reply into Terminal for an AI agent.</span></div>
+    </div>
+  </div>
+</section>
+
 <section id="faq">
   <div class="wrap">
     <div class="head"><h2>Questions</h2></div>
@@ -393,7 +481,7 @@
   <div class="wrap">
     <div><a class="brand" href="/"><img src="/icon.png" alt="" width="28" height="28">Islang</a><p class="muted" style="font-size:14px;margin-top:12px">Made by <a href="https://aidancreates.space" style="color:var(--text)">Oybek Ruziev</a>.</p>
       <a class="macbase" href="https://macbase.app/apps/islang?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Islang is featured on MacBase" height="56" style="height:56px;width:auto;margin-top:18px;display:block"></a></div>
-    <div><h5>Product</h5><ul><li><a href="/#features">Features</a></li><li><a href="/#pets">Pets</a></li><li><a href="/changelog/">Changelog</a></li><li><a href="/#pricing">Pricing</a></li></ul></div>
+    <div><h5>Product</h5><ul><li><a href="/#features">Features</a></li><li><a href="/#pets">Pets</a></li><li><a href="/changelog/">Changelog</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/guides/notch-app-for-mac/">Choosing a notch app</a></li></ul></div>
     <div><h5>Support</h5><ul><li><a href="https://polar.sh/ruziev/portal">Find my license key</a></li><li><a href="mailto:r.oybek2001@gmail.com">Email support</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
     <div><h5>Legal</h5><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/refunds/">Refund policy</a></li></ul></div>
     <div class="base"><span>© 2026 Oybek Ruziev</span><span class="soc">
@@ -407,6 +495,7 @@
       </span></div>
   </div>
 </footer>
+<script src="/assets/i18n.js?v=1796120000" defer></script>
 
 <script>
 (()=>{
