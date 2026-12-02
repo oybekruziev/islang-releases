@@ -605,3 +605,13 @@ footer .soc a:hover{color:var(--text)}
 #ix ~ .hint{text-align:center}
 #new .sub{font:600 21px/1.25 var(--display);margin:56px 0 18px;color:var(--text)}
 @media (prefers-reduced-motion: reduce){.ix-isl img[data-ix-b]{transition:none}}
+
+/* ---------- "New" screenshots: always whole, never cropped ---------- */
+#new .shot .media{height:auto;aspect-ratio:16/10;padding:0 6%;display:flex;justify-content:center;align-items:flex-start;
+  background:radial-gradient(110% 80% at 50% 0,rgba(139,107,255,.14),transparent 62%),#05050a}
+#new .shot .media img{width:100%;height:auto;max-height:100%;object-fit:contain;object-position:top center;padding:0}
+#new .shot .media.hang img{filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+#new .shot .media.float{align-items:center;padding:6%}
+#new .shot .media.float img{width:auto;max-width:100%;border-radius:12px;box-shadow:0 22px 50px -22px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.06)}
+#new .shots+.sub{margin-top:56px}
+#new .shot figcaption b{padding-right:58px}
