@@ -195,7 +195,7 @@ section{padding:96px 0}
 .log{max-width:760px;margin:0 auto}
 .ver{border:1px solid var(--line);background:var(--panel);border-radius:var(--r-m);padding:26px 28px;margin-bottom:14px;text-align:left}
 .ver header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:6px}
-.ver h3{font-size:24px}
+.ver h3,.ver h2{font-size:24px;letter-spacing:-.02em;line-height:1.15}
 .ver time{color:var(--muted);font-size:13.5px}
 .ver p.sum{color:var(--text2);margin-bottom:12px}
 .ver h4{font:600 13px/1 var(--body);letter-spacing:0;color:var(--muted);margin:16px 0 8px}
@@ -256,7 +256,7 @@ details p{color:var(--text2);margin-top:10px;font-size:15px;text-align:left}
 /* footer */
 footer{border-top:1px solid var(--line);margin-top:40px}
 footer .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:56px 24px 28px}
-footer h5{font:600 13px/1 var(--body);color:var(--text);margin-bottom:14px}
+footer h5,footer .fh{font:600 13px/1 var(--body);color:var(--text);margin-bottom:14px}
 footer ul{list-style:none;display:grid;gap:10px;font-size:14px;color:var(--muted)}
 footer a:hover{color:var(--text)}
 footer .base{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:22px;margin-top:20px;font-size:13px;color:var(--muted)}

@@ -20,7 +20,7 @@ ru: {
 "b.cap":"Снимки","b.cap.d":"Скриншоты, запись экрана и текст с любого места на экране.",
 "b.price.d":"Один раз — и навсегда ваш.\nОдна лицензия — один Mac.","b.price.btn":"Купить Islang",
 "final.h":"Подарите вырезу<br class=\"m\"> друга.","final.p":"Заплатите один раз — и Islang ваш на этом Mac.",
-"foot.changelog":"Изменения","foot.terms":"Условия","foot.privacy":"Конфиденциальность","foot.refunds":"Возвраты","foot.portal":"Управление лицензией","foot.lang":"Язык"
+"foot.faq":"Вопросы","foot.guide":"Гид","foot.changelog":"Изменения","foot.terms":"Условия","foot.privacy":"Конфиденциальность","foot.refunds":"Возвраты","foot.portal":"Управление лицензией","foot.lang":"Язык"
 },
 uz: {
 "skip":"Asosiy qismga o‘tish",
@@ -39,7 +39,7 @@ uz: {
 "b.cap":"Suratga olish","b.cap.d":"Skrinshot, ekran yozuvi va ekrandagi istalgan matn.",
 "b.price.d":"Bir marta to‘lang — sizniki bo‘ladi.\nBitta litsenziya — bitta Mac.","b.price.btn":"Islang’ni olish",
 "final.h":"Notchingizga<br class=\"m\"> do‘st sovg‘a qiling.","final.p":"Bir marta to‘lang — Islang shu Mac’da sizniki.",
-"foot.changelog":"O‘zgarishlar","foot.terms":"Shartlar","foot.privacy":"Maxfiylik","foot.refunds":"Pulni qaytarish","foot.portal":"Litsenziyani boshqarish","foot.lang":"Til"
+"foot.faq":"Savollar","foot.guide":"Qo‘llanma","foot.changelog":"O‘zgarishlar","foot.terms":"Shartlar","foot.privacy":"Maxfiylik","foot.refunds":"Pulni qaytarish","foot.portal":"Litsenziyani boshqarish","foot.lang":"Til"
 }
 };
 const X = window.ISLANG_EXTRA || {};
