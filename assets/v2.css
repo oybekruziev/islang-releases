@@ -200,3 +200,64 @@ img{display:block}
 .perms dt{color:var(--ink);font-weight:500}
 .perms dd{margin:2px 0 0}
 @media (max-width:720px){.faqp{padding-top:40px}.faqp h1{font-size:36px;line-height:42px}}
+
+/* Guides */
+.art{max-width:768px;margin:0 auto;padding:56px 24px 0;font-size:17px;line-height:28px;color:#3b3834}
+.art .crumb{font-size:14px;line-height:20px;color:var(--ink2);display:flex;gap:8px}
+.art .crumb a:hover{color:var(--ink)}
+.art h1{margin:12px 0 0;font-size:46px;line-height:52px;font-weight:600;letter-spacing:-1.1px;color:var(--ink);text-wrap:balance}
+.art .by{margin:16px 0 0;font-size:14px;line-height:20px;color:var(--ink2)}
+.art .lead{margin:28px 0 0;font-size:20px;line-height:31px;color:var(--ink)}
+.art .note{margin:20px 0 0;padding:16px 20px;background:var(--chip);border-radius:16px;font-size:15px;line-height:23px;color:#4c4843}
+.art h2{margin:52px 0 0;font-size:28px;line-height:35px;font-weight:600;letter-spacing:-.5px;color:var(--ink);text-wrap:balance}
+.art h3{margin:28px 0 0;font-size:19px;line-height:26px;font-weight:600;letter-spacing:-.2px;color:var(--ink)}
+.art p{margin:14px 0 0}
+.art h3+p{margin-top:6px}
+.art ul,.art ol{margin:14px 0 0;padding-left:24px}
+.art li{margin-top:8px;padding-left:4px}
+.art strong{font-weight:600;color:var(--ink)}
+.art p a,.art li a,.art td a,.art tbody th a{color:var(--ink);text-decoration:underline;text-decoration-color:#bdb6ab;text-underline-offset:3px}
+.art p a:hover,.art li a:hover,.art td a:hover,.art tbody th a:hover{text-decoration-color:var(--ink)}
+.art code,.art kbd{font-family:var(--mono);font-size:.86em;background:var(--chip);border-radius:6px;padding:2px 6px;color:var(--ink);overflow-wrap:anywhere}
+.art figure{margin:32px 0 0}
+.art figure img{width:100%;height:auto;border-radius:20px}
+.art figcaption{margin-top:10px;font-size:13px;line-height:18px;color:var(--ink2);text-align:center}
+.tw{margin-top:20px;background:#fff;border-radius:20px;overflow-x:auto}
+.tw table{width:100%;border-collapse:collapse;font-size:15px;line-height:22px}
+.tw th,.tw td{text-align:left;vertical-align:top;padding:14px 20px}
+.tw thead th{font-size:13px;font-weight:500;color:var(--ink2);white-space:nowrap}
+.tw tbody th{font-weight:600;color:var(--ink)}
+.tw tbody tr{border-top:1px solid var(--line)}
+.art .cta{margin-top:64px;background:#fff;border-radius:28px;padding:24px 28px;display:flex;align-items:center;gap:20px}
+.art .cta img{width:76px;height:65px;flex:none}
+.art .cta p{margin:0;font-size:15px;line-height:22px;color:var(--ink2)}
+.art .cta .ct{font-size:19px;line-height:26px;font-weight:600;color:var(--ink)}
+.art .cta .cb{margin-left:auto;display:flex;gap:10px}
+.art .more ul{list-style:none;padding:0}
+.art .more li{padding:0;margin-top:10px}
+.art .gl{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:12px}
+.art .gl li{margin:0;padding:0}
+.art .gl a{display:block;background:#fff;border-radius:20px;padding:22px 26px;text-decoration:none;transition:box-shadow .15s}
+.art .gl a:hover{box-shadow:inset 0 0 0 1px #cfc9bf}
+.art .gl h2{margin:0;font-size:20px;line-height:27px;letter-spacing:-.3px}
+.art .gl p{margin:6px 0 0;font-size:15px;line-height:23px;color:var(--ink2)}
+@media (max-width:720px){
+  .art{padding-top:28px;font-size:16px;line-height:26px}
+  .art h1{font-size:33px;line-height:39px;letter-spacing:-.7px}
+  .art .lead{font-size:18px;line-height:28px}
+  .art h2{margin-top:44px;font-size:24px;line-height:30px}
+  .art figure img{border-radius:14px}
+  .tw{overflow:visible}
+  .tw table,.tw tbody,.tw tr,.tw tbody th,.tw td{display:block}
+  .tw thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tw tbody tr{padding:16px 20px}
+  .tw tbody tr:first-child{border-top:0}
+  .tw tbody th,.tw td{padding:0}
+  .tw tbody th{font-size:16px;line-height:24px}
+  .tw td{display:grid;grid-template-columns:112px 1fr;gap:12px;margin-top:6px}
+  .tw td::before{content:attr(data-l);color:var(--ink2);font-size:14px}
+  .art .cta img{margin:-6px 0 -10px -16px}
+  .art .cta{flex-direction:column;align-items:flex-start;padding:24px}
+  .art .cta>div{width:100%}
+  .art .cta .cb{margin:0;flex-direction:column;gap:8px}
+}

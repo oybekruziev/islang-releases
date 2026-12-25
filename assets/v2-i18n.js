@@ -39,7 +39,7 @@ uz: {
 "b.cap":"Suratga olish","b.cap.d":"Skrinshot, ekran yozuvi va ekrandagi istalgan matn.",
 "b.price.d":"Bir marta to‘lang — sizniki bo‘ladi.\nBitta litsenziya — bitta Mac.","b.price.btn":"Islang’ni olish",
 "final.h":"Notchingizga<br class=\"m\"> do‘st sovg‘a qiling.","final.p":"Bir marta to‘lang — Islang shu Mac’da sizniki.",
-"foot.faq":"Savollar","foot.guide":"Qo‘llanma","foot.changelog":"O‘zgarishlar","foot.terms":"Shartlar","foot.privacy":"Maxfiylik","foot.refunds":"Pulni qaytarish","foot.portal":"Litsenziyani boshqarish","foot.lang":"Til"
+"foot.faq":"Savollar","foot.guide":"Qo‘llanmalar","foot.changelog":"O‘zgarishlar","foot.terms":"Shartlar","foot.privacy":"Maxfiylik","foot.refunds":"Pulni qaytarish","foot.portal":"Litsenziyani boshqarish","foot.lang":"Til"
 }
 };
 const X = window.ISLANG_EXTRA || {};

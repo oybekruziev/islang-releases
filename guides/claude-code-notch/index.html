@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude Code in the MacBook notch: see when it needs you</title>
+<meta name="description" content="Claude Code stops and waits while you are in another window. Show its sessions, questions and plan limits in the MacBook notch, and answer from there.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://islang.xyz/guides/claude-code-notch/">
+<meta name="theme-color" content="#F5F3EF">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Islang">
+<meta property="og:url" content="https://islang.xyz/guides/claude-code-notch/">
+<meta property="og:title" content="Claude Code in the MacBook notch: see when it needs you">
+<meta property="og:description" content="Claude Code stops and waits while you are in another window. Show its sessions, questions and plan limits in the MacBook notch, and answer from there.">
+<meta property="og:image" content="https://islang.xyz/img/og-3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Islang island open under a MacBook notch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@aidan_creates">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/v2.css?v=1798200000">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"See Claude Code in your MacBook notch","description":"Claude Code stops and waits while you are in another window. Show its sessions, questions and plan limits in the MacBook notch, and answer from there.","image":"https://islang.xyz/img/og-3.jpg","author":{"@type":"Person","name":"Oybek Ruziev","url":"https://aidancreates.space"},"publisher":{"@type":"Organization","name":"Islang","url":"https://islang.xyz/","logo":{"@type":"ImageObject","url":"https://islang.xyz/icon.png"}},"datePublished":"2026-12-25","dateModified":"2026-12-25","mainEntityOfPage":"https://islang.xyz/guides/claude-code-notch/","inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Islang","item":"https://islang.xyz/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://islang.xyz/guides/"},{"@type":"ListItem","position":3,"name":"See Claude Code in your MacBook notch","item":"https://islang.xyz/guides/claude-code-notch/"}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="hdr">
+  <a class="brand" href="/" aria-label="Islang home"><img src="/img/logo.png" alt="" width="28" height="28"><span>Islang</span><span class="ver">v0.37</span></a>
+  <nav class="hnav" aria-label="Main">
+    <a class="hl" href="/changelog/" data-i18n="nav.changelog">Changelog</a>
+    <a class="hl" href="/faq/" data-i18n="nav.faq">FAQ</a>
+    <a class="btn chip sm" data-dl href="https://github.com/oybekruziev/islang-releases/releases/download/v0.37/Islang-0.37.dmg"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><use href="#sApple"/></svg><span data-i18n="nav.download">Download</span></a>
+  </nav>
+</header>
+
+<main id="main" class="art">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Islang</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a></nav>
+<h1>See Claude Code in your MacBook notch</h1>
+<p class="by">By <a href="https://aidancreates.space">Oybek Ruziev</a>, maker of Islang. Updated <time datetime="2026-12-25">December 25, 2026</time>.</p>
+<p class="lead">Claude Code often stops to ask something while you are in another window. Islang shows its sessions in the MacBook notch, so you see the question right away and can answer without looking for the terminal.</p>
+<figure><img src="/img/g/islang-agents.webp" alt="The Agents page of Islang: a Claude Code plan waiting for approval, with Claude and Codex limits below" width="1360" height="1049" loading="lazy"><figcaption>A Claude Code plan waiting for an answer in Islang, with sample data.</figcaption></figure>
+<h2>What you see</h2>
+<ul>
+<li><strong>Who needs you.</strong> Each session shows whether it is running, waiting for your answer or finished.</li>
+<li><strong>What it wants.</strong> Allow or deny a step from the notch, or jump to the right terminal.</li>
+<li><strong>Your limits.</strong> How much of your Claude and Codex plan is used and when it resets.</li>
+<li><strong>A closed view.</strong> With the island closed, a small circle beside the notch shows an agent at work or waiting.</li>
+</ul>
+<h2>How to set it up</h2>
+<ol>
+<li>Install <a href="/">Islang</a> and open the Agents page, the one with the robot icon.</li>
+<li>Click Connect next to Claude Code. Islang adds a small hook to <code>~/.claude/settings.json</code> and saves a backup of the file first.</li>
+<li>Start a new session with <code>claude</code> in your terminal. It appears on the island.</li>
+</ol>
+<p>To undo it, click Disconnect on the same page.</p>
+<h2>Which agents work</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Agent</th><th scope="col">What the island shows</th></tr></thead><tbody><tr><th scope="row">Claude Code</th><td data-l="What the island shows">Prompts, questions, steps to approve, finished turns and plan limits</td></tr><tr><th scope="row">Codex</th><td data-l="What the island shows">When a turn is finished, and plan limits</td></tr><tr><th scope="row">Cursor Agent</th><td data-l="What the island shows">Prompts, file edits and when it finishes</td></tr><tr><th scope="row">Gemini CLI</th><td data-l="What the island shows">Prompts, questions and when it finishes</td></tr><tr><th scope="row">Aider</th><td data-l="What the island shows">That it is running in a terminal</td></tr></tbody></table></div>
+<h2>Give your AI a way to reach you</h2>
+<p>Islang also has an MCP server. Connect Claude, Claude Code, Codex, Gemini CLI or Cursor to it, and the AI can show an answer on the island, ask you something with buttons or post a status line. It can also read your clipboard and shelf when you ask it to use them. Copy the config from the Agents page.</p>
+<h2>Without a notch app</h2>
+<p>Claude Code can run your own command when it needs attention, through its hooks. A hook that plays a sound or sends a macOS notification is free and takes a few minutes to set up. A notch app adds the answer buttons, all sessions in one place and the limits.</p>
+<h2>Is my code sent anywhere?</h2>
+<p>Not by Islang. Sessions are read on your Mac and shown on your Mac. The agent itself talks to its own service as usual. Details are in the <a href="/privacy/">privacy policy</a>.</p>
+<section class="cta" aria-label="Get Islang"><img src="/img/p/miso-waves-hello.webp" alt="" width="101" height="86"><div><p class="ct">Give your notch a friend.</p><p>$4.99 once. macOS 14 or later.</p></div><div class="cb"><a class="btn dark" href="https://buy.polar.sh/polar_cl_M8aZo5p89YQxDum0iN4iMfEm7W0dC8hVKHcwv2e0XCx">Buy for $4.99</a><a class="btn white" href="/#demo">Try the live demo</a></div></section>
+<section class="more"><h2>More guides</h2><ul><li><a href="/guides/best-notch-apps-for-mac/">The best notch apps for Mac in 2026</a></li><li><a href="/guides/dynamic-island-for-mac/">Dynamic Island on Mac: which Macs have it, and how to get one</a></li><li><a href="/guides/notch-app-for-mac/">How to choose a notch app for your MacBook</a></li><li><a href="/guides/clipboard-history-mac/">How to see clipboard history on a Mac</a></li></ul></section>
+</main>
+
+<footer class="ftr">
+  <div class="frow">
+    <p class="copy">© 2026 Islang</p>
+    <nav class="flinks" aria-label="Footer">
+      <a href="/faq/" data-i18n="foot.faq">FAQ</a>
+      <a href="/guides/" data-i18n="foot.guide">Guides</a>
+      <a href="/changelog/" data-i18n="foot.changelog">Changelog</a>
+      <a href="/terms/" data-i18n="foot.terms">Terms</a>
+      <a href="/privacy/" data-i18n="foot.privacy">Privacy</a>
+      <a href="/refunds/" data-i18n="foot.refunds">Refunds</a>
+      <a href="https://polar.sh/islang/portal" data-i18n="foot.portal">Manage licence</a>
+      <label class="lang"><span class="sr" data-i18n="foot.lang">Language</span><select id="lang"><option value="en">English</option><option value="ru">Русский</option><option value="uz">O‘zbekcha</option></select></label>
+    </nav>
+  </div>
+  <div class="wm" aria-hidden="true"><span class="wm-i">I<img src="/img/p/miso-sleeps.webp" alt="" width="101" height="86"></span>slang</div>
+</footer>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="sApple" viewBox="0 0 24 24"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol></svg>
+<script src="/assets/v2-i18n.js?v=1798200000" defer></script>
+<script src="/assets/t.js" defer></script>
+</body>
+</html>
